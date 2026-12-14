@@ -246,7 +246,7 @@ const sidebars: SidebarsConfig = {
     { type: 'doc', id: 'practices/robot-arm/placeholder', label: '机械臂系列总览' },
     {
       type: 'category',
-      label: '家铭原创 · ROS 机械臂实战',
+      label: '原创实战 · ROS 机械臂',
       collapsed: false,
       items: [
         { type: 'doc', id: 'practices/robot-arm/jiaming-arm-course/intro', label: '课程总览与学习路线' },

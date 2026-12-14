@@ -76,7 +76,7 @@ function HomepageHeader() {
         <div className={styles.heroCopy}>
           <Link className={styles.eyebrow} to="/docs/introduction/intro">
             <span className={styles.statusDot} />
-            {translate({message: "胡家铭 · 机器人学习与工程实战"})}
+            {translate({message: "机器人学习与工程实战"})}
             <ArrowUpRight size={14} aria-hidden="true" />
           </Link>
           <h1>
@@ -85,7 +85,7 @@ function HomepageHeader() {
             <span>{translate({message: "走进具身智能。"})}</span>
           </h1>
           <p className={styles.intro}>
-            {translate({id: "home.heroLead", message: "西南交通大学控制工程研一在读，记录 ROS 机械臂、机器视觉与具身智能的仿真、真机和复现实验。浏览器零配置，先玩仿真，再动手跑通。"})}
+            {translate({id: "home.heroLead", message: "记录 ROS 机械臂、机器视觉与具身智能的仿真、真机和复现实验。浏览器零配置，先玩仿真，再动手跑通。"})}
           </p>
           <div className={styles.actions}>
             <Link className="site-button site-button--primary" to="/simulation">
@@ -197,7 +197,7 @@ function Community() {
           <div>
             <p className="section-kicker">{translate({message: "关于这个站"})}</p>
             <h2 id="community-title">{translate({message: "把每一次实验，沉淀成能复现的教程。"})}</h2>
-            <p>{translate({id: "home.communityShort", message: "本站由胡家铭维护，基于 Datawhale 开源教程《Dive into Embodied AI》改编（CC BY-NC-SA 4.0）；新增 ROS 机械臂视觉伺服、动态避障与力控切换等原创实战，欢迎提 Issue 交流。"})}</p>
+            <p>{translate({id: "home.communityShort", message: "本站为个人维护的学习站，基于 Datawhale 开源教程《Dive into Embodied AI》改编（CC BY-NC-SA 4.0）；新增 ROS 机械臂视觉伺服、动态避障与力控切换等原创实战，欢迎提 Issue 交流。"})}</p>
           </div>
           <div className={styles.communityLinks}>
             <a className="site-button site-button--primary" href="https://github.com/hujiaming-1335/dive-into-embodied-ai">
@@ -217,7 +217,7 @@ function Community() {
 
 export default function Home(): React.JSX.Element {
   return (
-    <Layout wrapperClassName={styles.homeLayout} title={translate({message: "家铭机器人实验室"})} description={translate({message: "胡家铭的机器人学习站：ROS 机械臂、机器视觉与具身智能，含在线仿真、理论基础、项目实战与原创机械臂课程。"})}>
+    <Layout wrapperClassName={styles.homeLayout} title={translate({message: "机器人实验室"})} description={translate({message: "机器人学习站：ROS 机械臂、机器视觉与具身智能，含在线仿真、理论基础、项目实战与原创机械臂课程。"})}>
       <main className={styles.home}>
         <HomepageHeader />
         <div id="learning-paths" className={styles.learningPaths}>

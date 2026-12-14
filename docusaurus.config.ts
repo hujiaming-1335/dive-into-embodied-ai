@@ -13,8 +13,8 @@ const mathjaxConfig = {
 const baseUrl = '/dive-into-embodied-ai/';
 
 const config: Config = {
-  title: '家铭机器人实验室',
-  tagline: '胡家铭的机器人学习站 · 从机械臂到具身智能',
+  title: '机器人实验室',
+  tagline: '机器人学习站 · 从机械臂到具身智能',
   favicon: 'img/favicon.svg',
 
   url: 'https://hujiaming-1335.github.io',
@@ -124,7 +124,7 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: '家铭机器人实验室',
+      title: '机器人实验室',
       logo: {
         alt: 'Embodied AI',
         src: 'img/logo.svg',
@@ -212,7 +212,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} 胡家铭 · 基于 Datawhale《Dive into Embodied AI》（CC BY-NC-SA 4.0）改编. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} 机器人实验室 · 基于 Datawhale《Dive into Embodied AI》（CC BY-NC-SA 4.0）改编. Built with Docusaurus.`,
     },
     prism: {
       theme: require('prism-react-renderer').themes.github,
