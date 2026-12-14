@@ -2205,7 +2205,7 @@
     "message": "Braccio bimanuale ACT che trasferisce un cubo in simulazione ALOHA"
   },
   "home.heroLead": {
-    "message": "Guida veri robot nel browser senza installazioni, poi costruisci umanoidi, quadrupedi e bracci da zero."
+    "message": "Appunti su bracci robotici ROS, visione artificiale e intelligenza incarnata: simulazione, robot reali ed esperimenti di riproduzione. Zero configurazione nel browser: prima gioca, poi costruisci."
   },
   "home.ctaSim": {
     "message": "Prova la simulazione live"
@@ -2220,13 +2220,13 @@
     "message": "progetti pratici"
   },
   "home.statSetup": {
-    "message": "configurazione richiesta"
+    "message": "bracci collaborativi in laboratorio"
   },
   "home.stageTabsLabel": {
     "message": "Cambia demo robot"
   },
   "home.communityShort": {
-    "message": "Gratuito e open source (CC BY-NC-SA 4.0). Apri una issue, condividi una riproduzione o contribuisci a un capitolo."
+    "message": "Sito di apprendimento personale adattato dal tutorial open source Dive into Embodied AI di Datawhale (CC BY-NC-SA 4.0), con pratica originale su servoing visivo, evitamento dinamico degli ostacoli e commutazione al controllo di forza. Issue benvenute."
   },
   "path.kicker": {
     "message": "GUIDA RAPIDA IN 30 SECONDI"
@@ -2663,50 +2663,166 @@
   "quaddle.sim.caption": {
     "message": "Tutti i 46 comandi inviano solo bersagli di posizione [-1.2, 1.2] rad ai quattro servo, senza forze esterne. Il browser esegue la libreria verificata Fase 1+2 (skills_phase2.json); via CLI sono disponibili anche le politiche PPO residue multi-comando e per gradini."
   },
-  "quaddle.skill.kup": { "message": "In piedi" },
-  "quaddle.skill.calib": { "message": "Zero calib" },
-  "quaddle.skill.krest": { "message": "Riposo" },
-  "quaddle.skill.khi": { "message": "Saluta" },
-  "quaddle.skill.kpd": { "message": "Finto morto" },
-  "quaddle.skill.krc": { "message": "Recupero" },
-  "quaddle.skill.body_pose": { "message": "Posa corpo" },
-  "quaddle.skill.kwkF": { "message": "Avanti" },
-  "quaddle.skill.kbkF": { "message": "Indietro" },
-  "quaddle.skill.kwkL": { "message": "Avanti sx" },
-  "quaddle.skill.kwkR": { "message": "Avanti dx" },
-  "quaddle.skill.kbkL": { "message": "Indietro sx" },
-  "quaddle.skill.kbkR": { "message": "Indietro dx" },
-  "quaddle.skill.kvtL": { "message": "Ruota sx" },
-  "quaddle.skill.kvtR": { "message": "Ruota dx" },
-  "quaddle.skill.kcrF": { "message": "Striscia av." },
-  "quaddle.skill.kcrL": { "message": "Striscia sx" },
-  "quaddle.skill.kcrR": { "message": "Striscia dx" },
-  "quaddle.skill.ktrF": { "message": "Trotto av." },
-  "quaddle.skill.ktrL": { "message": "Trotto sx" },
-  "quaddle.skill.ktrR": { "message": "Trotto dx" },
-  "quaddle.skill.ksideL": { "message": "Laterale sx" },
-  "quaddle.skill.ksideR": { "message": "Laterale dx" },
-  "quaddle.skill.kpaceF": { "message": "Ambio" },
-  "quaddle.skill.kbdF": { "message": "Balzo" },
-  "quaddle.skill.ktiptoeF": { "message": "In punta" },
-  "quaddle.skill.kmarchF": { "message": "Marcia" },
-  "quaddle.skill.kdragWkF": { "message": "Passo trasc." },
-  "quaddle.skill.kslide": { "message": "Scivolata" },
-  "quaddle.skill.kqFrontScoot": { "message": "Spinta ant." },
-  "quaddle.skill.kbackScoot": { "message": "Spinta post." },
-  "quaddle.skill.kglide": { "message": "Planata" },
-  "quaddle.skill.ktriCatF": { "message": "Tri-Cat av." },
-  "quaddle.skill.ktriCatL": { "message": "Tri-Cat sx" },
-  "quaddle.skill.ktriCatR": { "message": "Tri-Cat dx" },
-  "quaddle.skill.kvt2L": { "message": "Ruota2 sx" },
-  "quaddle.skill.kvt2R": { "message": "Ruota2 dx" },
-  "quaddle.skill.kqDance": { "message": "Danza" },
-  "quaddle.skill.kqStepHalf": { "message": "Mezzo grad." },
-  "quaddle.skill.kqStep": { "message": "Gradini" },
-  "quaddle.skill.khds": { "message": "Verticale" },
-  "quaddle.skill.kqBiped": { "message": "Bipede" },
-  "quaddle.skill.kjumpSlide": { "message": "Salto sciv." },
-  "quaddle.skill.kbf": { "message": "Impulso ind." },
-  "quaddle.skill.kff": { "message": "Impulso av." },
-  "quaddle.skill.kflipRoll": { "message": "Rotolamento" }
+  "quaddle.skill.kup": {
+    "message": "In piedi"
+  },
+  "quaddle.skill.calib": {
+    "message": "Zero calib"
+  },
+  "quaddle.skill.krest": {
+    "message": "Riposo"
+  },
+  "quaddle.skill.khi": {
+    "message": "Saluta"
+  },
+  "quaddle.skill.kpd": {
+    "message": "Finto morto"
+  },
+  "quaddle.skill.krc": {
+    "message": "Recupero"
+  },
+  "quaddle.skill.body_pose": {
+    "message": "Posa corpo"
+  },
+  "quaddle.skill.kwkF": {
+    "message": "Avanti"
+  },
+  "quaddle.skill.kbkF": {
+    "message": "Indietro"
+  },
+  "quaddle.skill.kwkL": {
+    "message": "Avanti sx"
+  },
+  "quaddle.skill.kwkR": {
+    "message": "Avanti dx"
+  },
+  "quaddle.skill.kbkL": {
+    "message": "Indietro sx"
+  },
+  "quaddle.skill.kbkR": {
+    "message": "Indietro dx"
+  },
+  "quaddle.skill.kvtL": {
+    "message": "Ruota sx"
+  },
+  "quaddle.skill.kvtR": {
+    "message": "Ruota dx"
+  },
+  "quaddle.skill.kcrF": {
+    "message": "Striscia av."
+  },
+  "quaddle.skill.kcrL": {
+    "message": "Striscia sx"
+  },
+  "quaddle.skill.kcrR": {
+    "message": "Striscia dx"
+  },
+  "quaddle.skill.ktrF": {
+    "message": "Trotto av."
+  },
+  "quaddle.skill.ktrL": {
+    "message": "Trotto sx"
+  },
+  "quaddle.skill.ktrR": {
+    "message": "Trotto dx"
+  },
+  "quaddle.skill.ksideL": {
+    "message": "Laterale sx"
+  },
+  "quaddle.skill.ksideR": {
+    "message": "Laterale dx"
+  },
+  "quaddle.skill.kpaceF": {
+    "message": "Ambio"
+  },
+  "quaddle.skill.kbdF": {
+    "message": "Balzo"
+  },
+  "quaddle.skill.ktiptoeF": {
+    "message": "In punta"
+  },
+  "quaddle.skill.kmarchF": {
+    "message": "Marcia"
+  },
+  "quaddle.skill.kdragWkF": {
+    "message": "Passo trasc."
+  },
+  "quaddle.skill.kslide": {
+    "message": "Scivolata"
+  },
+  "quaddle.skill.kqFrontScoot": {
+    "message": "Spinta ant."
+  },
+  "quaddle.skill.kbackScoot": {
+    "message": "Spinta post."
+  },
+  "quaddle.skill.kglide": {
+    "message": "Planata"
+  },
+  "quaddle.skill.ktriCatF": {
+    "message": "Tri-Cat av."
+  },
+  "quaddle.skill.ktriCatL": {
+    "message": "Tri-Cat sx"
+  },
+  "quaddle.skill.ktriCatR": {
+    "message": "Tri-Cat dx"
+  },
+  "quaddle.skill.kvt2L": {
+    "message": "Ruota2 sx"
+  },
+  "quaddle.skill.kvt2R": {
+    "message": "Ruota2 dx"
+  },
+  "quaddle.skill.kqDance": {
+    "message": "Danza"
+  },
+  "quaddle.skill.kqStepHalf": {
+    "message": "Mezzo grad."
+  },
+  "quaddle.skill.kqStep": {
+    "message": "Gradini"
+  },
+  "quaddle.skill.khds": {
+    "message": "Verticale"
+  },
+  "quaddle.skill.kqBiped": {
+    "message": "Bipede"
+  },
+  "quaddle.skill.kjumpSlide": {
+    "message": "Salto sciv."
+  },
+  "quaddle.skill.kbf": {
+    "message": "Impulso ind."
+  },
+  "quaddle.skill.kff": {
+    "message": "Impulso av."
+  },
+  "quaddle.skill.kflipRoll": {
+    "message": "Rotolamento"
+  },
+  "机器人学习与工程实战": {
+    "message": "Apprendimento e pratica ingegneristica robotica"
+  },
+  "从机械臂出发，": {
+    "message": "Partendo dai bracci robotici,"
+  },
+  "走进具身智能。": {
+    "message": "verso l’intelligenza incarnata."
+  },
+  "我的机械臂课程": {
+    "message": "Il mio corso sui bracci robotici"
+  },
+  "关于这个站": {
+    "message": "Informazioni sul sito"
+  },
+  "把每一次实验，沉淀成能复现的教程。": {
+    "message": "Trasforma ogni esperimento in un tutorial riproducibile."
+  },
+  "机器人实验室": {
+    "message": "Laboratorio di Robotica"
+  },
+  "机器人学习站：ROS 机械臂、机器视觉与具身智能，含在线仿真、理论基础、项目实战与原创机械臂课程。": {
+    "message": "Un sito per imparare la robotica: bracci robotici ROS, visione artificiale e intelligenza incarnata, con simulazione online, fondamenti, progetti e un corso originale sui bracci robotici."
+  }
 }
