@@ -76,24 +76,24 @@ function HomepageHeader() {
         <div className={styles.heroCopy}>
           <Link className={styles.eyebrow} to="/docs/introduction/intro">
             <span className={styles.statusDot} />
-            {translate({message: "DATAWHALE · 开源具身智能教程"})}
+            {translate({message: "胡家铭 · 机器人学习与工程实战"})}
             <ArrowUpRight size={14} aria-hidden="true" />
           </Link>
           <h1>
-            {translate({message: "让机器人，"})}
+            {translate({message: "从机械臂出发，"})}
             <br />
-            <span>{translate({message: "感知并行动。"})}</span>
+            <span>{translate({message: "走进具身智能。"})}</span>
           </h1>
           <p className={styles.intro}>
-            {translate({id: "home.heroLead", message: "浏览器零配置玩仿真，从零到一跑通人形、四足与机械臂。"})}
+            {translate({id: "home.heroLead", message: "西南交通大学控制工程研一在读，记录 ROS 机械臂、机器视觉与具身智能的仿真、真机和复现实验。浏览器零配置，先玩仿真，再动手跑通。"})}
           </p>
           <div className={styles.actions}>
             <Link className="site-button site-button--primary" to="/simulation">
               <Play size={16} aria-hidden="true" />
               {translate({id: "home.ctaSim", message: "免费玩在线仿真"})}
             </Link>
-            <Link className={styles.heroSecondaryBtn} to="/docs/introduction/intro">
-              {translate({message: "新手入门"})}
+            <Link className={styles.heroSecondaryBtn} to="/docs/practices/robot-arm/jiaming-arm-course/intro">
+              {translate({message: "我的机械臂课程"})}
             </Link>
             <a className={styles.heroAnchor} href="#learning-paths">
               {translate({id: "home.ctaPath", message: "30 秒选路线"})}
@@ -103,7 +103,7 @@ function HomepageHeader() {
           <ul className={styles.heroStats} aria-label={translate({message: "课程特色"})}>
             <li><strong>7</strong><span>{translate({id: "home.statRobots", message: "款浏览器机器人"})}</span></li>
             <li><strong>29</strong><span>{translate({id: "home.statProjects", message: "篇完整实战"})}</span></li>
-            <li><strong>0</strong><span>{translate({id: "home.statSetup", message: "配置上手体验"})}</span></li>
+            <li><strong>3</strong><span>{translate({id: "home.statSetup", message: "款实验室协作机械臂"})}</span></li>
           </ul>
         </div>
 
@@ -195,18 +195,18 @@ function Community() {
       <div className="home-container">
         <div className={styles.communityInner}>
           <div>
-            <p className="section-kicker">{translate({message: "与 DATAWHALE 一起学习"})}</p>
-            <h2 id="community-title">{translate({message: "每一次复现，都让开源更进一步。"})}</h2>
-            <p>{translate({id: "home.communityShort", message: "完全免费开源（CC BY-NC-SA 4.0），欢迎提 Issue、分享复现结果或认领专题共建。"})}</p>
+            <p className="section-kicker">{translate({message: "关于这个站"})}</p>
+            <h2 id="community-title">{translate({message: "把每一次实验，沉淀成能复现的教程。"})}</h2>
+            <p>{translate({id: "home.communityShort", message: "本站由胡家铭维护，基于 Datawhale 开源教程《Dive into Embodied AI》改编（CC BY-NC-SA 4.0）；新增 ROS 机械臂视觉伺服、动态避障与力控切换等原创实战，欢迎提 Issue 交流。"})}</p>
           </div>
           <div className={styles.communityLinks}>
-            <a className="site-button site-button--primary" href="https://github.com/datawhalechina/dive-into-embodied-ai">
+            <a className="site-button site-button--primary" href="https://github.com/hujiaming-1335/dive-into-embodied-ai">
               {translate({message: "在 GitHub 参与共建"})}
               <ArrowUpRight size={18} aria-hidden="true" />
             </a>
             <div>
-              <a href="https://github.com/datawhalechina/dive-into-embodied-ai/issues">{translate({message: "反馈问题"})}</a>
-              <a href="https://github.com/datawhalechina/dive-into-embodied-ai/discussions">{translate({message: "参与讨论"})}</a>
+              <a href="https://github.com/hujiaming-1335/dive-into-embodied-ai/issues">{translate({message: "反馈问题"})}</a>
+              <a href="https://github.com/hujiaming-1335/dive-into-embodied-ai/discussions">{translate({message: "参与讨论"})}</a>
             </div>
           </div>
         </div>
@@ -217,7 +217,7 @@ function Community() {
 
 export default function Home(): React.JSX.Element {
   return (
-    <Layout wrapperClassName={styles.homeLayout} title={translate({message: "动手学具身智能"})} description={translate({message: "Datawhale 开源具身智能学习站：具身导论、理论基础与项目实战，连接机器人学习、论文、数据集和开源工具。"})}>
+    <Layout wrapperClassName={styles.homeLayout} title={translate({message: "家铭机器人实验室"})} description={translate({message: "胡家铭的机器人学习站：ROS 机械臂、机器视觉与具身智能，含在线仿真、理论基础、项目实战与原创机械臂课程。"})}>
       <main className={styles.home}>
         <HomepageHeader />
         <div id="learning-paths" className={styles.learningPaths}>

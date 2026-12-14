@@ -246,6 +246,16 @@ const sidebars: SidebarsConfig = {
     { type: 'doc', id: 'practices/robot-arm/placeholder', label: '机械臂系列总览' },
     {
       type: 'category',
+      label: '家铭原创 · ROS 机械臂实战',
+      collapsed: false,
+      items: [
+        { type: 'doc', id: 'practices/robot-arm/jiaming-arm-course/intro', label: '课程总览与学习路线' },
+        { type: 'doc', id: 'practices/robot-arm/jiaming-arm-course/visual-servo', label: '1. 视觉伺服抓取' },
+        { type: 'doc', id: 'practices/robot-arm/jiaming-arm-course/dynamic-avoidance-force', label: '2. 动态避障与力控切换' },
+      ],
+    },
+    {
+      type: 'category',
       label: 'MuJoCo 与连续控制',
       collapsed: false,
       items: [

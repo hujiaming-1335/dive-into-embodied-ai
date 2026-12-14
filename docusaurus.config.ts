@@ -13,8 +13,8 @@ const mathjaxConfig = {
 const baseUrl = '/dive-into-embodied-ai/';
 
 const config: Config = {
-  title: 'Dive into Embodied AI',
-  tagline: '动手学具身智能',
+  title: '家铭机器人实验室',
+  tagline: '胡家铭的机器人学习站 · 从机械臂到具身智能',
   favicon: 'img/favicon.svg',
 
   url: 'https://hujiaming-1335.github.io',
@@ -124,7 +124,7 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'Dive into Embodied AI',
+      title: '家铭机器人实验室',
       logo: {
         alt: 'Embodied AI',
         src: 'img/logo.svg',
@@ -171,7 +171,7 @@ const config: Config = {
           position: 'right',
         },
         {
-          href: 'https://github.com/datawhalechina/dive-into-embodied-ai',
+          href: 'https://github.com/hujiaming-1335/dive-into-embodied-ai',
           position: 'right',
           className: 'header-github-link',
           'aria-label': 'GitHub repository',
@@ -194,10 +194,10 @@ const config: Config = {
           items: [
             {
               label: 'GitHub Discussions',
-              href: 'https://github.com/datawhalechina/dive-into-embodied-ai/discussions',
+              href: 'https://github.com/hujiaming-1335/dive-into-embodied-ai/discussions',
             },
             {
-              label: 'Datawhale',
+              label: '原项目 Datawhale',
               href: 'https://datawhale.club',
             },
           ],
@@ -207,12 +207,12 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/datawhalechina/dive-into-embodied-ai',
+              href: 'https://github.com/hujiaming-1335/dive-into-embodied-ai',
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Datawhale. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} 胡家铭 · 基于 Datawhale《Dive into Embodied AI》（CC BY-NC-SA 4.0）改编. Built with Docusaurus.`,
     },
     prism: {
       theme: require('prism-react-renderer').themes.github,
