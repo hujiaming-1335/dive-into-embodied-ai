@@ -2160,7 +2160,7 @@
     "message": "ACT bimanual robot arm transferring a cube in ALOHA simulation"
   },
   "home.heroLead": {
-    "message": "Drive real robots in your browser with zero setup, then build humanoids, quadrupeds, and arms end to end."
+    "message": "Notes on ROS robotic arms, machine vision and embodied intelligence: simulation, real robots and reproduction experiments. Zero setup in your browser: play first, then build."
   },
   "home.ctaSim": {
     "message": "Try live simulation"
@@ -2175,13 +2175,13 @@
     "message": "hands-on projects"
   },
   "home.statSetup": {
-    "message": "setup to start"
+    "message": "collaborative arms in the lab"
   },
   "home.stageTabsLabel": {
     "message": "Switch robot demo"
   },
   "home.communityShort": {
-    "message": "Free and open source (CC BY-NC-SA 4.0). Open an issue, share your reproduction, or claim a chapter."
+    "message": "A personally maintained learning site adapted from Datawhale’s open-source Dive into Embodied AI (CC BY-NC-SA 4.0), with original practice on visual servoing, dynamic obstacle avoidance and force-control switching. Issues welcome."
   },
   "path.kicker": {
     "message": "30-SEC START GUIDE"
@@ -2618,50 +2618,166 @@
   "quaddle.sim.caption": {
     "message": "All 46 commands write only [-1.2, 1.2] rad thigh position targets with zero external forces. The browser runs the verified Phase 1+2 parameter library (skills_phase2.json); CLI scripts additionally support command-conditioned and stair-climbing residual PPO policies."
   },
-  "quaddle.skill.kup": { "message": "Stand" },
-  "quaddle.skill.calib": { "message": "Zero Calib" },
-  "quaddle.skill.krest": { "message": "Rest" },
-  "quaddle.skill.khi": { "message": "Wave Hi" },
-  "quaddle.skill.kpd": { "message": "Play Dead" },
-  "quaddle.skill.krc": { "message": "Recover" },
-  "quaddle.skill.body_pose": { "message": "Body Pose" },
-  "quaddle.skill.kwkF": { "message": "Forward" },
-  "quaddle.skill.kbkF": { "message": "Backward" },
-  "quaddle.skill.kwkL": { "message": "Fwd Left" },
-  "quaddle.skill.kwkR": { "message": "Fwd Right" },
-  "quaddle.skill.kbkL": { "message": "Back Left" },
-  "quaddle.skill.kbkR": { "message": "Back Right" },
-  "quaddle.skill.kvtL": { "message": "Spin Left" },
-  "quaddle.skill.kvtR": { "message": "Spin Right" },
-  "quaddle.skill.kcrF": { "message": "Crawl Fwd" },
-  "quaddle.skill.kcrL": { "message": "Crawl Left" },
-  "quaddle.skill.kcrR": { "message": "Crawl Right" },
-  "quaddle.skill.ktrF": { "message": "Trot Fwd" },
-  "quaddle.skill.ktrL": { "message": "Trot Left" },
-  "quaddle.skill.ktrR": { "message": "Trot Right" },
-  "quaddle.skill.ksideL": { "message": "Side Left" },
-  "quaddle.skill.ksideR": { "message": "Side Right" },
-  "quaddle.skill.kpaceF": { "message": "Pace" },
-  "quaddle.skill.kbdF": { "message": "Bound" },
-  "quaddle.skill.ktiptoeF": { "message": "Tiptoe" },
-  "quaddle.skill.kmarchF": { "message": "March" },
-  "quaddle.skill.kdragWkF": { "message": "Drag Walk" },
-  "quaddle.skill.kslide": { "message": "Slide" },
-  "quaddle.skill.kqFrontScoot": { "message": "Front Scoot" },
-  "quaddle.skill.kbackScoot": { "message": "Back Scoot" },
-  "quaddle.skill.kglide": { "message": "Glide" },
-  "quaddle.skill.ktriCatF": { "message": "Tri-Cat Fwd" },
-  "quaddle.skill.ktriCatL": { "message": "Tri-Cat Left" },
-  "quaddle.skill.ktriCatR": { "message": "Tri-Cat Right" },
-  "quaddle.skill.kvt2L": { "message": "Spin2 Left" },
-  "quaddle.skill.kvt2R": { "message": "Spin2 Right" },
-  "quaddle.skill.kqDance": { "message": "Dance" },
-  "quaddle.skill.kqStepHalf": { "message": "Half Step" },
-  "quaddle.skill.kqStep": { "message": "Step Climb" },
-  "quaddle.skill.khds": { "message": "Handstand" },
-  "quaddle.skill.kqBiped": { "message": "Biped Stand" },
-  "quaddle.skill.kjumpSlide": { "message": "Jump Slide" },
-  "quaddle.skill.kbf": { "message": "Backflip Burst" },
-  "quaddle.skill.kff": { "message": "Frontflip Burst" },
-  "quaddle.skill.kflipRoll": { "message": "Flip Roll" }
+  "quaddle.skill.kup": {
+    "message": "Stand"
+  },
+  "quaddle.skill.calib": {
+    "message": "Zero Calib"
+  },
+  "quaddle.skill.krest": {
+    "message": "Rest"
+  },
+  "quaddle.skill.khi": {
+    "message": "Wave Hi"
+  },
+  "quaddle.skill.kpd": {
+    "message": "Play Dead"
+  },
+  "quaddle.skill.krc": {
+    "message": "Recover"
+  },
+  "quaddle.skill.body_pose": {
+    "message": "Body Pose"
+  },
+  "quaddle.skill.kwkF": {
+    "message": "Forward"
+  },
+  "quaddle.skill.kbkF": {
+    "message": "Backward"
+  },
+  "quaddle.skill.kwkL": {
+    "message": "Fwd Left"
+  },
+  "quaddle.skill.kwkR": {
+    "message": "Fwd Right"
+  },
+  "quaddle.skill.kbkL": {
+    "message": "Back Left"
+  },
+  "quaddle.skill.kbkR": {
+    "message": "Back Right"
+  },
+  "quaddle.skill.kvtL": {
+    "message": "Spin Left"
+  },
+  "quaddle.skill.kvtR": {
+    "message": "Spin Right"
+  },
+  "quaddle.skill.kcrF": {
+    "message": "Crawl Fwd"
+  },
+  "quaddle.skill.kcrL": {
+    "message": "Crawl Left"
+  },
+  "quaddle.skill.kcrR": {
+    "message": "Crawl Right"
+  },
+  "quaddle.skill.ktrF": {
+    "message": "Trot Fwd"
+  },
+  "quaddle.skill.ktrL": {
+    "message": "Trot Left"
+  },
+  "quaddle.skill.ktrR": {
+    "message": "Trot Right"
+  },
+  "quaddle.skill.ksideL": {
+    "message": "Side Left"
+  },
+  "quaddle.skill.ksideR": {
+    "message": "Side Right"
+  },
+  "quaddle.skill.kpaceF": {
+    "message": "Pace"
+  },
+  "quaddle.skill.kbdF": {
+    "message": "Bound"
+  },
+  "quaddle.skill.ktiptoeF": {
+    "message": "Tiptoe"
+  },
+  "quaddle.skill.kmarchF": {
+    "message": "March"
+  },
+  "quaddle.skill.kdragWkF": {
+    "message": "Drag Walk"
+  },
+  "quaddle.skill.kslide": {
+    "message": "Slide"
+  },
+  "quaddle.skill.kqFrontScoot": {
+    "message": "Front Scoot"
+  },
+  "quaddle.skill.kbackScoot": {
+    "message": "Back Scoot"
+  },
+  "quaddle.skill.kglide": {
+    "message": "Glide"
+  },
+  "quaddle.skill.ktriCatF": {
+    "message": "Tri-Cat Fwd"
+  },
+  "quaddle.skill.ktriCatL": {
+    "message": "Tri-Cat Left"
+  },
+  "quaddle.skill.ktriCatR": {
+    "message": "Tri-Cat Right"
+  },
+  "quaddle.skill.kvt2L": {
+    "message": "Spin2 Left"
+  },
+  "quaddle.skill.kvt2R": {
+    "message": "Spin2 Right"
+  },
+  "quaddle.skill.kqDance": {
+    "message": "Dance"
+  },
+  "quaddle.skill.kqStepHalf": {
+    "message": "Half Step"
+  },
+  "quaddle.skill.kqStep": {
+    "message": "Step Climb"
+  },
+  "quaddle.skill.khds": {
+    "message": "Handstand"
+  },
+  "quaddle.skill.kqBiped": {
+    "message": "Biped Stand"
+  },
+  "quaddle.skill.kjumpSlide": {
+    "message": "Jump Slide"
+  },
+  "quaddle.skill.kbf": {
+    "message": "Backflip Burst"
+  },
+  "quaddle.skill.kff": {
+    "message": "Frontflip Burst"
+  },
+  "quaddle.skill.kflipRoll": {
+    "message": "Flip Roll"
+  },
+  "机器人学习与工程实战": {
+    "message": "Robotics learning and engineering practice"
+  },
+  "从机械臂出发，": {
+    "message": "Starting from robotic arms,"
+  },
+  "走进具身智能。": {
+    "message": "into embodied intelligence."
+  },
+  "我的机械臂课程": {
+    "message": "My robotic-arm course"
+  },
+  "关于这个站": {
+    "message": "About this site"
+  },
+  "把每一次实验，沉淀成能复现的教程。": {
+    "message": "Turn every experiment into a reproducible tutorial."
+  },
+  "机器人实验室": {
+    "message": "Robotics Lab"
+  },
+  "机器人学习站：ROS 机械臂、机器视觉与具身智能，含在线仿真、理论基础、项目实战与原创机械臂课程。": {
+    "message": "A robotics learning site: ROS robotic arms, machine vision and embodied intelligence, with online simulation, foundations, projects and an original robotic-arm course."
+  }
 }
