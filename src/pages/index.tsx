@@ -92,6 +92,9 @@ function HomepageHeader() {
               <Play size={16} aria-hidden="true" />
               {translate({id: "home.ctaSim", message: "免费玩在线仿真"})}
             </Link>
+            <Link className={styles.heroSecondaryBtn} to="/docs/introduction/intro">
+              {translate({message: "新手入门"})}
+            </Link>
             <Link className={styles.heroSecondaryBtn} to="/docs/practices/robot-arm/jiaming-arm-course/intro">
               {translate({message: "我的机械臂课程"})}
             </Link>
